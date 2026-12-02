@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Access your saved crops bookmarked locally in your browser on CropCare.">
+  <title>Your Saved Crops - CropCare</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/bookmarks.js"></script>
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="brand-logo">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M18 32C18 32 6 24.5 6 13.5C6 8.5 10.5 5 16.5 5C17.2 5 17.8 5.1 18.4 5.2C15.4 8.2 14.3 13 16 17.8C17.6 12.2 21.6 7.8 29.5 6.5C30 14.5 26 23.5 18 32Z" fill="#176B2C"/>
+          </svg>
+          <span>Crop<span>Care</span></span>
+        </a>
+        <button type="button" id="menu-toggle" class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="explore.html">Explore Crops</a></li>
+          <li><a href="diseases.html">Diseases</a></li>
+          <li><a href="farming-tips.html">Farming Tips</a></li>
+          <li><a href="saved-crops.html" class="active">Saved <span id="nav-saved-badge" class="saved-badge" hidden>0</span></a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="scenic-banner" style="min-height: 70vh;">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <h1>Your Saved Crops</h1>
+            <p class="text-muted">Access your bookmarked crops anytime using Browser Local Storage</p>
+          </div>
+          <button type="button" id="clear-saved-btn" class="btn btn-danger-outline btn-sm" hidden>Clear All</button>
+        </div>
+
+        <div id="storage-warning" class="alert alert-error" hidden></div>
+
+        <div class="grid-4" id="saved-crops-grid"></div>
+
+        <div class="empty-state" id="saved-empty-state" hidden>
+          <h2>No Saved Crops Yet</h2>
+          <p>Bookmark any crop from Explore Crops or Crop Details to save it here for quick reference.</p>
+          <a href="explore.html" class="btn btn-green">Explore 21 Crops</a>
+        </div>
+      </div>
+
+      <div class="wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+          <path d="M0,28 C320,76 680,0 1080,44 C1260,62 1370,48 1440,34 L1440,70 L0,70 Z" fill="#f7faf5"></path>
+        </svg>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="color: #ffffff;">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M18 32C18 32 6 24.5 6 13.5C6 8.5 10.5 5 16.5 5C17.2 5 17.8 5.1 18.4 5.2C15.4 8.2 14.3 13 16 17.8C17.6 12.2 21.6 7.8 29.5 6.5C30 14.5 26 23.5 18 32Z" fill="#75C943"/>
+            </svg>
+            <span>Crop<span style="color: #75c943;">Care</span></span>
+          </a>
+          <p class="footer-tagline">Grow Better. Understand Crops.</p>
+          <p class="footer-text">A clean crop disease information and farming guidance portal built using HTML5, CSS3, and Vanilla JavaScript.</p>
+        </div>
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore Crops</a></li>
+            <li><a href="diseases.html">Diseases</a></li>
+            <li><a href="farming-tips.html">Farming Tips</a></li>
+            <li><a href="saved-crops.html">Saved Crops</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Our Mission</h3>
+          <p class="footer-text">To empower farmers, students, and learners with structured agricultural knowledge. Informational portal only; not an automated diagnostic tool.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> CropCare. Academic B.Tech CSE Project.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
+

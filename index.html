@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="CropCare - Crop Disease Information and Farming Guidance Portal.">
+  <title>CropCare - Crop Disease Information &amp; Farming Guidance Portal</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script defer src="js/data.js"></script>
+  <script defer src="js/bookmarks.js"></script>
+  <script defer src="js/main.js"></script>
+  <script defer src="js/home.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <nav class="navbar" aria-label="Main navigation">
+        <a href="index.html" class="brand-logo">
+          <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M18 32C18 32 6 24.5 6 13.5C6 8.5 10.5 5 16.5 5C17.2 5 17.8 5.1 18.4 5.2C15.4 8.2 14.3 13 16 17.8C17.6 12.2 21.6 7.8 29.5 6.5C30 14.5 26 23.5 18 32Z" fill="#176B2C"/>
+          </svg>
+          <span>Crop<span>Care</span></span>
+        </a>
+
+        <button type="button" id="menu-toggle" class="menu-btn" aria-label="Toggle menu" aria-expanded="false">&#9776;</button>
+
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html" class="active">Home</a></li>
+          <li><a href="explore.html">Explore Crops</a></li>
+          <li><a href="diseases.html">Diseases</a></li>
+          <li><a href="farming-tips.html">Farming Tips</a></li>
+          <li><a href="saved-crops.html">Saved <span id="nav-saved-badge" class="saved-badge" hidden>0</span></a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Grow Better<br><span>With CropCare</span></h1>
+          <p>Explore 21 major crops, learn about common plant diseases, and discover practical farming tips in one simple portal.</p>
+          <div class="hero-buttons">
+            <a href="explore.html" class="btn btn-green">Explore Crops &rarr;</a>
+            <a href="diseases.html" class="btn btn-outline-green">Disease Library</a>
+          </div>
+        </div>
+      </div>
+      <div class="wave-bottom" aria-hidden="true">
+        <svg viewBox="0 0 1440 70" preserveAspectRatio="none">
+          <path d="M0,28 C320,76 680,0 1080,44 C1260,62 1370,48 1440,34 L1440,70 L0,70 Z" fill="#f7faf5"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="section">
+      <div class="container">
+        <div class="section-heading">
+          <h2>Our Features</h2>
+          <p>Everything you need to explore crops, understand diseases, and plan better care</p>
+        </div>
+
+        <div class="grid-4">
+          <a href="explore.html" class="feature-card">
+            <div class="icon-circle" aria-hidden="true">🌱</div>
+            <h3>Crop Information</h3>
+            <div class="feature-sub">Detailed Guides</div>
+            <p>Season, soil, temperature, irrigation, and fertilizer guidance for 21 crops.</p>
+          </a>
+
+          <a href="diseases.html" class="feature-card">
+            <div class="icon-circle" aria-hidden="true">🛡️</div>
+            <h3>Disease Library</h3>
+            <div class="feature-sub">Symptoms &amp; Prevention</div>
+            <p>Structured profiles of fungal, bacterial, and viral diseases with care tips.</p>
+          </a>
+
+          <a href="farming-tips.html" class="feature-card">
+            <div class="icon-circle" aria-hidden="true">💡</div>
+            <h3>Farming Tips</h3>
+            <div class="feature-sub">Practical Advice</div>
+            <p>Best practices on soil health, smart irrigation, seeds, and crop care.</p>
+          </a>
+
+          <a href="saved-crops.html" class="feature-card">
+            <div class="icon-circle" aria-hidden="true">★</div>
+            <h3>Save Crops</h3>
+            <div class="feature-sub">Your Favorites</div>
+            <p>Bookmark crops in browser Local Storage for quick reference anytime.</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Crops Section -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-top-row">
+          <div>
+            <h2>Featured Crops</h2>
+            <p class="text-muted">Explore some of our most popular crops</p>
+          </div>
+          <a href="explore.html" class="text-green" style="font-weight: 600;">View All &rarr;</a>
+        </div>
+
+        <div class="grid-5" id="featured-crops-grid"></div>
+      </div>
+    </section>
+
+    <!-- Callout Banner -->
+    <section class="section" style="padding-top: 0;">
+      <div class="container">
+        <div class="callout-box">
+          <div>
+            <h2>Protect Your Harvest With Early Disease Awareness</h2>
+            <p>Browse 24 documented crop diseases by crop and severity, or review practical farming guides.</p>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="diseases.html" class="btn btn-accent">Explore Diseases &rarr;</a>
+            <a href="farming-tips.html" class="btn btn-outline-light">Farming Tips</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand-logo" style="color: #ffffff;">
+            <svg width="28" height="28" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M18 32C18 32 6 24.5 6 13.5C6 8.5 10.5 5 16.5 5C17.2 5 17.8 5.1 18.4 5.2C15.4 8.2 14.3 13 16 17.8C17.6 12.2 21.6 7.8 29.5 6.5C30 14.5 26 23.5 18 32Z" fill="#75C943"/>
+            </svg>
+            <span>Crop<span style="color: #75c943;">Care</span></span>
+          </a>
+          <p class="footer-tagline">Grow Better. Understand Crops.</p>
+          <p class="footer-text">A clean crop disease information and farming guidance portal built using HTML5, CSS3, and Vanilla JavaScript.</p>
+        </div>
+
+        <div>
+          <h3>Quick Links</h3>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="explore.html">Explore Crops</a></li>
+            <li><a href="diseases.html">Diseases</a></li>
+            <li><a href="farming-tips.html">Farming Tips</a></li>
+            <li><a href="saved-crops.html">Saved Crops</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3>Our Mission</h3>
+          <p class="footer-text">To empower farmers, students, and learners with structured agricultural knowledge. Informational portal only; not an automated diagnostic tool.</p>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="footer-year">2026</span> CropCare. Academic B.Tech CSE Project.</span>
+        <span>Built with HTML5, CSS3 &amp; Vanilla JavaScript</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

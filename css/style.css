@@ -1,0 +1,303 @@
+/* ========================================
+   CropCare - Main Stylesheet
+   ======================================== */
+
+:root {
+  --primary-green: #176b2c;
+  --dark-green: #0b3d20;
+  --light-green: #eaf5e5;
+  --accent-green: #75c943;
+  --white: #ffffff;
+  --off-white: #f7faf5;
+  --text-dark: #17251b;
+  --text-muted: #657267;
+  --border-color: #dce9d6;
+  --shadow: 0 6px 20px rgba(11, 61, 32, 0.08);
+  --radius: 14px;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+body {
+  font-family: "Inter", "Segoe UI", Arial, sans-serif;
+  background-color: var(--off-white);
+  color: var(--text-dark);
+  line-height: 1.6;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+main {
+  flex: 1;
+}
+
+h1, h2, h3, h4 {
+  font-family: "Poppins", "Segoe UI", sans-serif;
+  color: var(--dark-green);
+  line-height: 1.25;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+ul {
+  list-style: none;
+}
+
+.container {
+  width: 100%;
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+.section {
+  padding: 56px 0;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 34px;
+}
+
+.section-heading h1,
+.section-heading h2 {
+  font-size: 2rem;
+  margin-bottom: 8px;
+}
+
+.section-heading p {
+  color: var(--text-muted);
+}
+
+.section-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.text-green {
+  color: var(--primary-green);
+}
+
+.text-muted {
+  color: var(--text-muted);
+}
+
+/* Grid Layouts */
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.grid-5 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 18px;
+}
+
+.split-box {
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 36px;
+  align-items: center;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  min-height: 470px;
+  display: flex;
+  align-items: center;
+  background-image: url("../images/theme/hero-seedling.jpg");
+  background-size: cover;
+  background-position: center right;
+  padding: 64px 0 84px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    100deg,
+    rgba(255, 255, 255, 0.96) 0%,
+    rgba(247, 250, 245, 0.88) 44%,
+    rgba(247, 250, 245, 0.18) 80%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 560px;
+}
+
+.hero-content h1 {
+  font-size: 3.1rem;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.hero-content h1 span {
+  color: var(--primary-green);
+}
+
+.hero-content p {
+  font-size: 1.06rem;
+  color: var(--text-muted);
+  margin-bottom: 24px;
+}
+
+.hero-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+/* Deep Forest Green Sections (Explore Crops & Disease Library) */
+.forest-section {
+  position: relative;
+  background: linear-gradient(155deg, #0e4a27 0%, #0b3d20 60%, #072915 100%);
+  color: var(--white);
+  padding: 54px 0 76px;
+}
+
+.forest-section h1,
+.forest-section h2,
+.forest-section h3 {
+  color: var(--white);
+}
+
+.forest-section .section-heading p {
+  color: #d7efc8;
+}
+
+/* Scenic Banner Header (Farming Tips & Saved Crops) */
+.scenic-banner {
+  position: relative;
+  background-image: url("../images/theme/farming-field.jpg");
+  background-size: cover;
+  background-position: center;
+  padding: 52px 0 76px;
+}
+
+.scenic-banner::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(247, 250, 245, 0.93) 0%,
+    rgba(247, 250, 245, 0.78) 60%,
+    rgba(234, 245, 229, 0.68) 100%
+  );
+}
+
+.scenic-banner .container {
+  position: relative;
+  z-index: 2;
+}
+
+.wave-bottom {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  line-height: 0;
+  pointer-events: none;
+}
+
+.wave-bottom svg {
+  width: 100%;
+  height: 44px;
+}
+
+/* Footer */
+.footer {
+  background-color: var(--dark-green);
+  color: #e6f2e8;
+  padding: 48px 0 24px;
+  margin-top: auto;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 0.9fr 1.1fr;
+  gap: 32px;
+  padding-bottom: 28px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer h3 {
+  color: var(--white);
+  font-size: 1rem;
+  margin-bottom: 12px;
+}
+
+.footer-tagline {
+  color: #d7efc8;
+  font-weight: 600;
+  margin: 10px 0 6px;
+}
+
+.footer-text {
+  font-size: 0.9rem;
+  color: rgba(230, 242, 232, 0.8);
+}
+
+.footer-links li {
+  margin-bottom: 6px;
+}
+
+.footer-links a {
+  font-size: 0.92rem;
+  color: rgba(230, 242, 232, 0.85);
+  transition: color 0.2s;
+}
+
+.footer-links a:hover {
+  color: var(--accent-green);
+}
+
+.footer-bottom {
+  padding-top: 18px;
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 12px;
+  font-size: 0.85rem;
+  color: rgba(230, 242, 232, 0.75);
+}

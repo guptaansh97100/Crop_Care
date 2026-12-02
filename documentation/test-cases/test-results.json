@@ -1,0 +1,127 @@
+{
+  "results": [
+    {
+      "id": "TC-01",
+      "feature": "Home Page Loading",
+      "input": "Open index.html",
+      "expected": "Hero heading, 4 feature cards, 5 featured crops, 0 broken images",
+      "actual": "H1=\"Grow BetterWith CropCare\", features=4, featuredCrops=5, brokenImgs=0",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-02",
+      "feature": "Navigation Links & Explore Page",
+      "input": "Verify 7 nav links and click Explore Crops",
+      "expected": "All 7 links valid and navigates to explore.html",
+      "actual": "Links=[index.html, explore.html, diseases.html, farming-tips.html, saved-crops.html, about.html, contact.html], current=http://127.0.0.1:5525/explore.html",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-03",
+      "feature": "All 21 Crop Cards & Images",
+      "input": "Load explore.html",
+      "expected": "21 crop cards render and all 21 crop images load with naturalWidth > 0",
+      "actual": "CropCards=21, totalImgs=21, brokenImgs=0",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-04",
+      "feature": "Crop Search & Empty State",
+      "input": "Search \"Wheat\", then \"xyzxyz\", then reset",
+      "expected": "Matches Wheat; empty state shown; reset restores 21",
+      "actual": "Wheat=1 (Wheat), empty=true, restored=21",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-05",
+      "feature": "Crop Category Filters",
+      "input": "Click Cereals, Pulses, Vegetables, Fruits, Others",
+      "expected": "Counts: Cereals=4, Pulses=4, Vegetables=5, Fruits=4, Others=4",
+      "actual": "Cereals:4, Pulses:4, Vegetables:5, Fruits:4, Others:4",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-06",
+      "feature": "Dynamic Crop Details & Invalid Param",
+      "input": "Open ?crop=tomato and ?crop=nonexistent",
+      "expected": "Tomato shows (Solanum lycopersicum); nonexistent shows Crop Not Found",
+      "actual": "sciName=\"(Solanum lycopersicum)\", brokenImgs=0, notFound=true",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-07",
+      "feature": "Disease Library Search & Filters",
+      "input": "Filter Blight + Tomato + High, then xyzxyz, then Reset",
+      "expected": "All=24, Tomato+High+Blight=1, empty=true, reset=24",
+      "actual": "All=24, Filtered=1, empty=true, afterReset=24",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-08",
+      "feature": "Disease Details & Invalid Param",
+      "input": "Open ?disease=early-blight and ?disease=badslug",
+      "expected": "Early Blight loads symptoms; badslug shows Disease Not Found",
+      "actual": "Name=\"Early Blight\", symptoms=3, notFound=true",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-09",
+      "feature": "Farming Tips Page",
+      "input": "Open farming-tips.html",
+      "expected": "6 farming tip cards render",
+      "actual": "TipCards=6",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-10",
+      "feature": "Bookmarks & Local Storage Persistence",
+      "input": "Empty check, save Tomato & Wheat, reload, remove, Clear All",
+      "expected": "2 saved persist across reload; remove leaves 1; Clear All restores empty state",
+      "actual": "empty=true, badge=2, beforeReload=2, afterReload=2, afterRemove=1, emptyAfterClear=true",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-11",
+      "feature": "About Page & Coverage Table",
+      "input": "Open about.html",
+      "expected": "Farmer image loads and 5-row coverage table renders",
+      "actual": "brokenImgs=0, tableRows=5",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-12",
+      "feature": "Contact Form Validation",
+      "input": "Submit empty, invalid email, then valid details",
+      "expected": "Invalid inputs blocked; valid submission confirms on-screen",
+      "actual": "emptyErr=true, emailErr=true, confirmed=true",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-13",
+      "feature": "404 Page",
+      "input": "Open 404.html",
+      "expected": "Displays 404 heading",
+      "actual": "H1=404",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-14",
+      "feature": "Responsive Layout & Mobile Menu",
+      "input": "Check 768px and 375px viewports + toggle hamburger menu",
+      "expected": "0 horizontal overflow; mobile menu opens",
+      "actual": "tabletOverflow=false, mobileOverflow=false, menuOpen=true",
+      "status": "Pass"
+    },
+    {
+      "id": "TC-15",
+      "feature": "Zero Console & HTTP Errors",
+      "input": "Monitor console, runtime exceptions, and local requests",
+      "expected": "0 console errors, 0 JS exceptions, 0 failed local requests",
+      "actual": "consoleErr=0, pageErr=0, failedReq=0",
+      "status": "Pass"
+    }
+  ],
+  "consoleErrors": [],
+  "pageErrors": [],
+  "failedRequests": []
+}
